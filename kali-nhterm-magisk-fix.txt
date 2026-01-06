@@ -1,0 +1,23 @@
+ ### Download the Fix Repository:
+Use git to clone the fix script 
+designed for modern Magisk:
+```
+
+git clone https://github.com/Dylanmurzello/kali-nhterm-magisk-fix
+  cd kali-nhterm-magisk-fix
+
+  ```
+  ### Execute the Script:
+Run the fix script 
+with execution permissions:
+```
+  
+chmod +x scripts/fix-nh.sh
+
+
+```
+
+
+cp scripts/kali /data/data/com.offsec.nhterm/files/usr/bin/kali
+  chmod 700 /data/data/com.offsec.nhterm/files/usr/bin/kali
+    sed -i 's/\r$//' /data/data/com.offsec.nhterm/files/usr/bin/kali
